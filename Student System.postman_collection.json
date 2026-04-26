@@ -1,0 +1,336 @@
+{
+  "info": {
+    "_postman_id": "ccf12c24-032f-439c-8113-0edc7fa6b9af",
+    "name": "Student System",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "37363142"
+  },
+  "item": [
+    {
+      "name": "add student",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"id\":\"1\",\r\n\"name\":\"hind\",\r\n\"age\":22,\r\n\"degree\": 98.70,\r\n\"gpa\":4.88\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/v1/student/add",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "student",
+            "add"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get student",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/v1/student/get",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "student",
+            "get"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "update student",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"id\": \"1\",\r\n\"name\": \"raghad\",\r\n\"age\": 22,\r\n\"degree\": 98.98,\r\n\"gpa\": 4.97\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/v1/student/update/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "student",
+            "update",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "delete student",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/v1/student/delete/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "student",
+            "delete",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "add student",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"id\": \"1\",\r\n  \"name\": \"Ali\",\r\n  \"age\": 20,\r\n  \"degree\":90.9,\r\n  \"gpa\": 4.7\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/v1/student/add",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "student",
+            "add"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "add student",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"id\": \"2\",\r\n  \"name\": \"Ahmad\",\r\n  \"age\": 20,\r\n  \"degree\":91,\r\n  \"gpa\": 4.8\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/v1/student/add",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "student",
+            "add"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "classify student",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"id\": \"3\",\r\n  \"name\": \"Hind\",\r\n  \"age\": 21,\r\n  \"degree\":97,\r\n  \"gpa\": 4.88\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/v1/student/classify",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "student",
+            "classify"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "add student",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"id\": \"1\",\r\n  \"name\": \"Ali\",\r\n  \"age\": 20,\r\n  \"degree\": 99,\r\n  \"gpa\": 4.6\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/v1/student/add",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "student",
+            "add"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "add student",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"id\": \"2\",\r\n  \"name\": \"Sara\",\r\n  \"age\": 21,\r\n  \"degree\": 70,\r\n  \"gpa\": 3.2\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/v1/student/add",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "student",
+            "add"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "add student",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"id\": \"3\",\r\n  \"name\": \"Mona\",\r\n  \"age\": 22,\r\n  \"degree\": 97,\r\n  \"gpa\": 4.8\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/v1/student/add",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "student",
+            "add"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "average",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"id\": \"3\",\r\n  \"name\": \"Hind\",\r\n  \"age\": 21,\r\n  \"degree\":97,\r\n  \"gpa\": 4.88\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/v1/student/above-average",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "student",
+            "above-average"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
